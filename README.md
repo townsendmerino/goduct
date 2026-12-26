@@ -473,4 +473,4 @@ Issues and PRs welcome. The fastest way to help: try goduct on a real project, f
 
 ## License
 
-MIT.
+Apache-2.0 — see [LICENSE](LICENSE).
